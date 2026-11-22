@@ -198,3 +198,4 @@ q-shield/
 
 ## 8. Scientific Honesty & Limitations
 This system is an authentic **quantum simulation and cybersecurity research prototype** designed to demonstrate quantum-measurement-based threat detection principles against digital signatures. It does not claim to replace formally proven production optical hardware or guarantee unconditional physical security against arbitrary side-channel attacks on physical detectors.
+OFF-CAMPUS CODE = SX3P6N
